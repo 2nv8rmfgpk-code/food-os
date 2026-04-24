@@ -106,10 +106,7 @@
 
 <script>
 function callEndpoint(url) {
-  fetch(url)
-    .then(r => r.text())
-    .then(t => alert(t))
-    .catch(() => alert("Error contacting endpoint."));
+  window.open(url, "_blank");
 }
 </script>
 
