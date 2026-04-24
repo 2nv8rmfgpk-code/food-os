@@ -1,59 +1,117 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Food OS — West Monroe</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #fafafa;
-            padding: 20px;
-            max-width: 600px;
-            margin: auto;
-        }
-        h1, h2 {
-            text-align: center;
-        }
-        .btn {
-            display: block;
-            background: #0078ff;
-            color: white;
-            padding: 14px;
-            margin: 10px 0;
-            text-align: center;
-            text-decoration: none;
-            border-radius: 8px;
-            font-size: 18px;
-        }
-        .btn:hover {
-            background: #005fcc;
-        }
-    </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Food OS – Button Panel</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    padding: 40px;
+  }
+  .container {
+    max-width: 500px;
+    margin: auto;
+  }
+  button {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #222;
+    color: white;
+    transition: 0.2s;
+  }
+  button:hover {
+    background: #444;
+  }
+</style>
 </head>
+
 <body>
+<div class="container">
 
-<h1>Food OS — West Monroe</h1>
+  <h2>Food OS – Action Panel</h2>
 
-<h2>Start</h2>
-<a class="btn" href="SHARE_PROMPT_LINK_RANDOMIZER">Pick Something For Me</a>
-<a class="btn" href="SHARE_PROMPT_LINK_UNDER40">Meals Under $40</a>
-<a class="btn" href="SHARE_PROMPT_LINK_OPENNOW">What’s Open Now</a>
-<a class="btn" href="SHARE_PROMPT_LINK_AZ">Browse A–Z</a>
+  <!-- 1 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/1')">
+    Generate 7‑Second Recipe
+  </button>
 
-<h2>Categories</h2>
-<a class="btn" href="SHARE_PROMPT_LINK_CHICKEN">Chicken</a>
-<a class="btn" href="SHARE_PROMPT_LINK_PIZZA">Pizza</a>
-<a class="btn" href="SHARE_PROMPT_LINK_MEXICAN">Mexican</a>
-<a class="btn" href="SHARE_PROMPT_LINK_ASIAN">Asian</a>
+  <!-- 2 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/2')">
+    Build Meal Plan
+  </button>
 
-<h2>Family Size</h2>
-<a class="btn" href="SHARE_PROMPT_LINK_FEEDS1">Just Me</a>
-<a class="btn" href="SHARE_PROMPT_LINK_FEEDS2">Me + One</a>
-<a class="btn" href="SHARE_PROMPT_LINK_FEEDS3">2 Adults + Toddler</a>
+  <!-- 3 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/3')">
+    Ingredient Substitutions
+  </button>
 
-<h2>Login</h2>
-<a class="btn" href="SHARE_PROMPT_LINK_TOKEN_CREATE">Create Login Token</a>
-<a class="btn" href="SHARE_PROMPT_LINK_TOKEN_USE">Use Login Token</a>
+  <!-- 4 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/4')">
+    Pantry Scan
+  </button>
+
+  <!-- 5 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/5')">
+    Calorie Estimate
+  </button>
+
+  <!-- 6 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/6')">
+    Build Grocery List
+  </button>
+
+  <!-- 7 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/7')">
+    Convert Units
+  </button>
+
+  <!-- 8 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/8')">
+    Cooking Mode
+  </button>
+
+  <!-- 9 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/9')">
+    Flavor Pairing
+  </button>
+
+  <!-- 10 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/10')">
+    Budget Meal Finder
+  </button>
+
+  <!-- 11 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/11')">
+    Nutrition Breakdown
+  </button>
+
+  <!-- 12 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/12')">
+    AI Chef Chat
+  </button>
+
+  <!-- 13 -->
+  <button onclick="callEndpoint('https://copilot.microsoft.com/shares/5q0q6q1q0q0q0q0q0q0q0q')">
+    Validate Login Token
+  </button>
+
+</div>
+
+<script>
+function callEndpoint(url) {
+  fetch(url)
+    .then(r => r.text())
+    .then(t => alert(t))
+    .catch(() => alert("Error contacting endpoint."));
+}
+</script>
 
 </body>
 </html>
